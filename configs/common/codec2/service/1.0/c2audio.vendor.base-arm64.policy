@@ -61,6 +61,7 @@ madvise: 1
 # crash dump policy additions
 clock_gettime: 1
 getpid: 1
+getppid: 1
 gettid: 1
 pipe2: 1
 recvmsg: 1
@@ -68,6 +69,7 @@ process_vm_readv: 1
 tgkill: 1
 rt_sigaction: 1
 rt_tgsigqueueinfo: 1
+uname: 1
 #mprotect: arg2 in 0x1|0x2
 munmap: 1
 #mmap: arg2 in 0x1|0x2
